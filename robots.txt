@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://siepierski-diesel.vercel.app/sitemap.xml
